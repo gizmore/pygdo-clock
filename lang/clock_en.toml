@@ -1,0 +1,4 @@
+module_clock = "Clock"
+
+mt_clock_overview = "clocks"
+md_clock_overview = "Overview of clock"
